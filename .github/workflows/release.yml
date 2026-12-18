@@ -93,7 +93,7 @@ jobs:
       # Restore the binary cache populated by the main-branch CI runs. This
       # job is read-only on the cache — saves come from ci.yml.
       - name: Restore vcpkg binary cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: ${{ github.workspace }}/vcpkg-binary-cache
           key: vcpkg-bincache-${{ matrix.os }}-${{ hashFiles('vcpkg.json') }}-v1
