@@ -79,14 +79,14 @@ jobs:
 
       - name: Bootstrap vcpkg (Windows — short path)
         if: runner.os == 'Windows'
-        uses: lukka/run-vcpkg@v11
+        uses: lukka/run-vcpkg@v11.7
         with:
           vcpkgDirectory: 'C:\v'
           vcpkgGitCommitId: 'd29e8309d1cf7a7cb6998a935b2ac5b1958a7432'
 
       - name: Bootstrap vcpkg (Linux / macOS)
         if: runner.os != 'Windows'
-        uses: lukka/run-vcpkg@v11
+        uses: lukka/run-vcpkg@v11.7
         with:
           vcpkgGitCommitId: 'd29e8309d1cf7a7cb6998a935b2ac5b1958a7432'
 
