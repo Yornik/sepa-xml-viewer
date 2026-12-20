@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # apt's `clang-format` differs by Ubuntu release (jammy=14, noble=18) and
       # diverges from what brew / latest LLVM produce — same .clang-format
@@ -66,7 +66,7 @@ jobs:
     # conflict.
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -145,7 +145,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0  # full history so `git describe --tags` works for ProjectVersion.cmake
 
