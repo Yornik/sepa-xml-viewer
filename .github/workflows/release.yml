@@ -367,7 +367,7 @@ jobs:
           file dist/* || true
 
       - name: Create draft GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           # `draft: true` is the safety belt — the workflow uploads every
           # artefact, but a human still has to click "Publish" on the
