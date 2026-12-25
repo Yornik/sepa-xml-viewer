@@ -339,7 +339,7 @@ jobs:
           Copy-Item "build/${{ matrix.preset }}/sepa-xml-viewer-*.zip" -Destination dist/
 
       - name: Upload artefacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dist-${{ matrix.os }}
           path: dist/*
@@ -354,7 +354,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Download all matrix artefacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           path: dist
           # Each matrix leg uploads its own dist-<os>; merge them into one
